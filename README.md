@@ -1,1 +1,0 @@
-# script-iac2.sh
